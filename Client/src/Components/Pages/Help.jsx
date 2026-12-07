@@ -6,7 +6,7 @@ import { EnvelopeIcon } from "@heroicons/react/24/solid";
 function Help() {
   const faqs = [
     {
-      question: "How does QuizWhiz generate questions?",
+      question: "How does QuizPoint generate questions?",
       answer:
         "Our AI analyzes thousands of reliable sources to create fresh, accurate questions tailored to your chosen topic every time.",
     },
@@ -31,7 +31,7 @@ function Help() {
         "Absolutely! Our AI generates new questions each time, even on the same topic.",
     },
     {
-      question: "Do I need to sign up to use QuizWhiz?",
+      question: "Do I need to sign up to use QuizPoint?",
       answer:
         "You can try quizzes without an account, but signing up unlocks features like saving scores, tracking progress, and customizing your profile.",
     },
@@ -56,8 +56,8 @@ function Help() {
         "At the moment, there's no direct way to report questions. However, we're working on adding a feedback option so users can flag issues easily in the future.",
     },
   ];
-  const yourEmail = "support@quizwhiz.com";
-  const defaultSubject = "Question about QuizWhiz";
+  const yourEmail = "support@quizPoint.com";
+  const defaultSubject = "Question about QuizPoint";
 
   const handleContactClick = () => {
     const mailtoLink = `mailto:${yourEmail}?subject=${encodeURIComponent(

@@ -38,7 +38,7 @@ function About() {
           </h1>
 
           <p className="text-base md:text-lg text-gray-700 dark:text-gray-300 leading-relaxed mx-auto w-full max-w-2xl">
-            QuizWhiz was born from a simple idea: learning should adapt to you—
+            QuizPoint was born from a simple idea: learning should adapt to you—
             not the other way around. We combine artificial intelligence with
             engaging design to make knowledge acquisition effortless and
             enjoyable.
@@ -64,7 +64,7 @@ function About() {
               </p>
               <p className="text-blue-100">
                 We believe education shouldn't be one-size-fits-all. That's why
-                we built QuizWhiz to adapt to your unique learning style and
+                we built QuizPoint to adapt to your unique learning style and
                 pace.
               </p>
             </div>
@@ -77,7 +77,7 @@ function About() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-gray-900 dark:text-white">
-              How QuizWhiz Works
+              How QuizPoint Works
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300">
               Getting started is simple and effective
@@ -253,13 +253,13 @@ function About() {
             </h2>
             <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
               Join thousands of learners who are mastering new topics with
-              QuizWhiz.
+              QuizPoint.
             </p>
             <a
               href="/"
               className="inline-block px-8 py-4 bg-white text-blue-600 font-bold rounded-lg shadow-lg hover:bg-gray-100 hover:scale-105 transition-transform duration-300"
             >
-              Try QuizWhiz Now
+              Try QuizPoint Now
             </a>
           </div>
         </div>

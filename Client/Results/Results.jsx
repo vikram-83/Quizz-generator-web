@@ -24,7 +24,7 @@ import {
   FaChartLine,
   FaRocket,
 } from "react-icons/fa";
-import ResultBox from "../../../assets/ResultBox/ResultBox";
+import ResultBox from "../src/assets/ResultBox/ResultBox";
 
 function Results() {
   const URL = import.meta.env.VITE_API_URL;

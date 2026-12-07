@@ -33,10 +33,10 @@ function Footer() {
           <div className="row">
             <div className="col-md-3 col-lg-4 col-xl-3 mx-auto mb-4">
               <h6 className="text-uppercase fw-bold mb-4 dark:text-white">
-                <i className="fas fa-brain me-3"></i>Quiz Whiz
+                <i className="fas fa-brain me-3"></i>Quiz Point
               </h6>
               <p className="mb-0">
-                Test your knowledge with Quiz Whiz! Engage in exciting quizzes
+                Test your knowledge with Quiz Point! Engage in exciting quizzes
                 and challenge yourself.
               </p>
             </div>
@@ -149,7 +149,7 @@ function Footer() {
               </h6>
               <p className="mb-1">
                 <i className="fas fa-envelope me-2 block"></i>
-                support@quizwhiz.com
+                support@quizPoint.com
               </p>
             </div>
           </div>
@@ -159,25 +159,25 @@ function Footer() {
         <p className="mb-1">
           Created and maintained by{" "}
           <a
-            href="https://github.com/vikram-83"
+            href="https://github.com/vikram-83/Quizz-generator-web"
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-600 hover:text-blue-800 hover:underline dark:text-blue-400 dark:hover:text-blue-300"
           >
             Vikram Chaudhari
           </a>{" "}
-          and{" "}
+          {" "}
           <a
-            href="https://github.com/vikram-83"
+            href="https://github.com/vikram-83/Quizz-generator-web"
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-600 hover:text-blue-800 hover:underline dark:text-blue-400 dark:hover:text-blue-300"
           >
-            Aman shukla 
+            
           </a>
         </p>
         <span className="text-gray-600 dark:text-gray-400">
-          © {new Date().getFullYear()} Quiz Whiz
+          © {new Date().getFullYear()} Quiz Point
         </span>
       </div>
     </footer>

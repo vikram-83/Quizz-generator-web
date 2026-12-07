@@ -12,7 +12,7 @@ import Home from "./Components/Pages/Home";
 import Quiz from "./Components/Pages/Quiz/Quiz";
 import Signup from "./Components/Pages/Authentication/Signup/Signup";
 import Login from "./Components/Pages/Authentication/Login/Login";
-import Results from "./Components/Pages/Results/Results";
+import Results from "../Results/Results";
 import Account from "./Components/Pages/Account/Account";
 import About from "./Components/Pages/About";
 import Help from "./Components/Pages/Help";

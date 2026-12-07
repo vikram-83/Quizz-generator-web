@@ -44,7 +44,7 @@ function Home() {
           <h1 className="text-5xl md:text-6xl font-extrabold mb-6 text-gray-900 dark:text-white leading-tight">
             Learn Smarter with{" "}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-indigo-600">
-              Praval khare
+              Vikram Chaudhari
             </span>
           </h1>
 
@@ -126,7 +126,7 @@ function Home() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center mb-8 sm:mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-gray-900 dark:text-white">
-              Why QuizWhiz Works
+              Why QuizPoint Works
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300">
               Science-backed learning techniques built into every quiz
@@ -191,7 +191,7 @@ function Home() {
         <div className="container mx-auto px-4">
           <div className="max-w-4xl mx-auto text-center mb-8 sm:mb-16">
             <h2 className="text-3xl md:text-4xl font-bold mb-4 text-gray-900 dark:text-white">
-              What Makes QuizWhiz Special
+              What Makes QuizPoint Special
             </h2>
             <p className="text-xl text-gray-600 dark:text-gray-300">
               More than just another quiz app
@@ -336,7 +336,7 @@ function Home() {
                 </div>
               </div>
               <p className="text-gray-700 dark:text-gray-300 italic mb-6">
-                "QuizWhiz has been a game-changer for my medical school studies.
+                "QuizPoint has been a game-changer for my medical school studies.
                 The spaced repetition algorithm helps me retain complex
                 information much better than traditional flashcards."
               </p>
@@ -401,7 +401,7 @@ function Home() {
             </h2>
             <p className="text-xl text-blue-100 mb-8 max-w-2xl mx-auto">
               Join thousands of learners who are mastering new topics faster
-              with QuizWhiz.
+              with QuizPoint.
             </p>
             <button
               onClick={handleGenerateClick}

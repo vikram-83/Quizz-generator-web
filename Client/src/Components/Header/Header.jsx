@@ -93,7 +93,7 @@ function Header({ darkMode, setDarkMode }) {
                 ${darkMode ? "text-slate-100" : "text-black"}
               `}
             >
-              QuizWhiz
+              QuizPoint
             </p>
           </Navbar.Brand>
 
