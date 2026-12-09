@@ -128,41 +128,40 @@ function Quiz() {
     }
   };
 
-  const handleConfigSubmit = async () => {
-    setError(null);
-    setIsLoading(true);
-    localStorage.removeItem("quizQuestions");
+ const handleConfigSubmit = async () => {
+  setError(null);
+  setIsLoading(true);
+  localStorage.removeItem("quizQuestions");
 
-    try {
-      const aiQuestions = await handleCompletion();
+  try {
+    const aiQuestions = await handleCompletion();
 
-      if (!aiQuestions || aiQuestions.length === 0) {
-        throw new Error("Failed to generate questions");
-      }
-
-      const duration = Number(config.timerDuration) || 10;
-      const count = aiQuestions.length;
-
-      setQuestions(aiQuestions);
-      setShowConfigModal(false);
-      setQuizStarted(true);
-      setTimer(duration);
-      setTotalTime(
-        config.timerType === "individual" ? duration * count : duration * 60
-      );
-      setStartTime(new Date());
-      setUserAnswers([]);
-      setCurrentQuestionIndex(0);
-      setSelectedOption(null);
-      setQuizFinished(false);
-    } catch (err) {
-      console.error("Error in handleConfigSubmit:", err);
-      setError(err.message || "Failed to generate questions. Please try again.");
-    } finally {
-      setIsLoading(false);
+    if (!aiQuestions || aiQuestions.length === 0) {
+      return;
     }
-  };
 
+    const duration = Number(config.timerDuration) || 10;
+    const count = aiQuestions.length;
+
+    setQuestions(aiQuestions);
+    setShowConfigModal(false);
+    setQuizStarted(true);
+    setTimer(duration);
+    setTotalTime(
+      config.timerType === "individual" ? duration * count : duration * 60
+    );
+    setStartTime(new Date());
+    setUserAnswers([]);
+    setCurrentQuestionIndex(0);
+    setSelectedOption(null);
+    setQuizFinished(false);
+  } catch (err) {
+    console.error("Error in handleConfigSubmit:", err);
+    setError(err.message || "Failed to generate questions. Please try again.");
+  } finally {
+    setIsLoading(false);
+  }
+};
   const finishQuiz = useCallback(
     async (answers) => {
       const endTime = new Date();

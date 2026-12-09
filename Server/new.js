@@ -9,7 +9,7 @@ const bcrypt = require('bcryptjs');
 const app = express();
 app.use(express.json());
 app.use(cors({
-  origin: ['http://localhost:5174','http://localhost:5173', 'https://quizwhiz-1t5d.onrender.com','https://quizwhiz-azure-one.vercel.app'],
+  origin: ['http://localhost:5174','http://localhost:5173', 'https://quizz-generator-web-git-main-vikram-83s-projects.vercel.app/','https://quizz-generator-web.onrender.com'],
   credentials: true
 }));
 
@@ -34,7 +34,7 @@ app.use('/user',require('./routes/auth'));
 app.use('/results',require('./routes/results'));
 app.use('/quiz', require('./routes/quiz'));
 
-// const PORT = 4000;app.use('/quiz', require('./routes/quiz'));
+
 const PORT = process.env.PORT || 4000;
 app.listen(PORT, () => {
     console.log(`Server Running on port ${PORT}`);
