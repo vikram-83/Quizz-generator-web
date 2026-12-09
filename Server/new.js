@@ -9,7 +9,11 @@ const bcrypt = require('bcryptjs');
 const app = express();
 app.use(express.json());
 app.use(cors({
-  origin: ['http://localhost:5174','http://localhost:5173', 'https://quizz-generator-web-git-main-vikram-83s-projects.vercel.app/','https://quizz-generator-web.onrender.com'],
+  origin: ['http://localhost:5174',
+    'http://localhost:5173',
+    'https://quizz-generator-web.vercel.app',
+    'https://quizz-generator-web-git-main-vikram-83s-projects.vercel.app',
+    'https://quizz-generator-web.onrender.com'],
   credentials: true
 }));
 
