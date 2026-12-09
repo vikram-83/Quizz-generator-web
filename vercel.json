@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "Server/new.js", "use": "@vercel/node" },
+    { "src": "Client/package.json", "use": "@vercel/static-build" }
+  ],
+  "routes": [
+    { "src": "/api/(.*)", "dest": "Server/new.js" },
+    { "src": "/(.*)", "dest": "Client/$1" }
+  ]
+}
